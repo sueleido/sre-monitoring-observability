@@ -1,0 +1,8 @@
+.env
+*.secret
+*.key
+*.pem
+grafana/data/
+prometheus/data/
+alertmanager/data/
+.DS_Store
